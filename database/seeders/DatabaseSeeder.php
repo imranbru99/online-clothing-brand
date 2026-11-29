@@ -249,5 +249,7 @@ Staff: packing, fittings, and RMA updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
